@@ -1,7 +1,7 @@
 Project Layout
 ===================
 
-Roam projects all live in the projects\ folder in the Roam install location.
+Roam projects all live in the ``projects\`` folder in the Roam install location.
 
 An example project folder layout looks like this:
 
@@ -17,9 +17,9 @@ Each project folder should contain the following:
 	Example Project folder.
 
 
-Roam will pick up the first QGIS project (.qgs) file in the folder and load it into the map.  All form configuration and any other Roam configuration for the project is found in settings.config.
+Roam will pick up the first QGIS project (.qgs) file in the folder and load it into the map.  All form configuration and any other Roam configuration for the project is found in ``settings.config``.
 
-A form folder must have a matching name in settings.config and contain the following files:
+A form folder must have a matching name in ``settings.config`` and contain the following files:
 
 	__init__.py
 	icon.png
@@ -30,7 +30,7 @@ Settings.Config
 
 The project settings.config file contains all the configuration that Roam needs for the form.  The file format is YAML.
 
-NOTE: YAML is sensitive to tabs. Why!? Make sure you are using spaces to indent. Also make sure you use a decent editor (Notepad++, Sublime, Vim, VS, etc) anything besides Notepad really, but you already do that.
+NOTE: YAML is sensitive to tabs. [Why!?](http://www.yaml.org/faq.html) Make sure you are using spaces to indent. Also make sure you use a decent editor (Notepad++, Sublime, Vim, VS, etc) anything besides Notepad really, but you already do that.
 
 Title and Description
 ----------------------
