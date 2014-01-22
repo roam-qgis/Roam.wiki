@@ -6,4 +6,4 @@ See the [User Guide](userguide) for a guide on using Roam.
 
 OR
 
-See [Creating a Roam project](https://github.com/DMS-Aus/Roam/wiki/creating-a-project) on how to create a Roam project.
+See [[Creating a Roam project|creating-a-project]] on how to create a Roam project.
