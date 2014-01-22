@@ -1,6 +1,4 @@
-Welcome to the Roam wiki!
-
-This wiki will contain information on how to use and create projects in Roam.
+This wiki will contain information on how to use and create projects in IntraMaps Roam.
 
 See the [[User Guide|userguide]] for a guide on using Roam.
 
