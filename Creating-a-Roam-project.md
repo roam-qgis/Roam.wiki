@@ -164,6 +164,8 @@ Supported widget types are:
 Each widget type contains its own widget config.  These are found under the ``config:`` key for each widget.
 
 ### List
+![list](images/list.png)
+
 List based on string list:
 
 ```python
@@ -190,6 +192,7 @@ config:
 ```
 
 ### Image
+![list](images/photo.png)
 
 ```python
 config:
@@ -203,7 +206,7 @@ NO WIDGET CONFIG
 ```
 
 ### Date
-
+![list](images/date.png)
 ```
 NO WIDGET CONFIG
 ```
