@@ -58,24 +58,24 @@ To control which layers will show up in the info panel when using the select too
 	    - 'Property Boundaries'
 	    - 'Main Roads'
 
-If this is not found in the settings.config file all layers will be selectable and the order is based on the project file order.
+If this is not found in the ``settings.config`` file all layers will be selectable and the order is based on the project file order.
 
 Forms
 ----------------------
 
-All forms are found under the forms: key.  The basic layout of form config is:
+All forms are found under the ``forms:`` key.  The basic layout of form config is:
 
 	forms:
 	  trees:                       # Must have a matching folder and unique
 	    layer: Trees               #Layer name in QGIS project
 	    label: Tree Inspection     # Label shown in Roam interface
-	    type: 'auto'               # Form type. Can be 'auto'/'custom'
+	    type: 'auto'               # Form type. Can be 'auto'
 	    display: |                 # Display expression show in the info panel
 	      [% "Botname" %]
 	    widgets:                   # List of widgets defined for this form.
 	      .... # Widgets listed here.
 
-The layer: key tells roam which layer this form is bound to. One layer can have many forms in Roam.  This allows for a project to have different views (forms) into the data model.   An example might be a asset table where all the different asset type information is in a single table rather then different layers.  You could then have a Trees form, and also a Bin form which both point to the same layer just different columns. 
+The ``layer:`` key tells roam which layer this form is bound to. One layer can have many forms in Roam.  This allows for a project to have different views (forms) into the data model.   An example might be a asset table where all the different asset type information is in a single table rather then different layers.  You could then have a Trees form, and also a Bin form which both point to the same layer just different columns. 
 
 An example of this setup might be:
 
@@ -102,13 +102,13 @@ This would then show up as two different forms.
 Widgets 
 =====================
 
-All forms in Roam are made up of widgets. Most widgets allow for data entry, some are just visual (group box, horizontal line, etc).   Each widget contains it's own config section under the widget: key. 
+All forms in Roam are made up of widgets. Most widgets allow for data entry, some are just visual (group box, horizontal line, etc).   Each widget contains its own config section under the `config:` key. 
 
 Note: Inline comments marked as #
 Note: The order of the keys do not matter
 
 	forms:
-	  {formname} <- Must be unique and have folder of the same name in project folder
+	  Trees
 	    layer: MyLayer
 	    label: UI Label
 	    type: 'auto'
@@ -122,7 +122,7 @@ Note: The order of the keys do not matter
 		  default: {value}                  # optional - See default section
 		  rememberlastvalue: true           # optional - Adds option to remember values
 		  config:                           # Optional for some widget
-		     {widget config}
+		     {widget config}                # Config for the widget
 
 Default Values 
 ----------------------
@@ -157,7 +157,7 @@ Supported widget types are:
  - Checkbox
  - Widget Configs
 
-Each widget type contains it's own widget config.  These are found under the config: key for each widget.
+Each widget type contains its own widget config.  These are found under the ``config:`` key for each widget.
 
 List
     List based on string list:
