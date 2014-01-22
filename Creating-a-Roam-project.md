@@ -30,7 +30,7 @@ Settings.Config
 
 The project settings.config file contains all the configuration that Roam needs for the form.  The file format is YAML.
 
-NOTE: YAML is sensitive to tabs. [Why!?](http://www.yaml.org/faq.html) Make sure you are using spaces to indent. Also make sure you use a decent editor (Notepad++, Sublime, Vim, VS, etc) anything besides Notepad really, but you already do that.
+**NOTE: YAML is sensitive to tabs. [Why!?](http://www.yaml.org/faq.html) Make sure you are using spaces to indent. Also make sure you use a decent editor (Notepad++, Sublime, Vim, VS, etc) anything besides Notepad really, but you already do that.**
 
 Title and Description
 ----------------------
