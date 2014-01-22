@@ -4,4 +4,4 @@ See the [[User Guide|userguide]] for a guide on using Roam.
 
 OR
 
-See [[Creating a Roam project|creating-a-project]] on how to create a Roam project.
+See [[Creating a Roam project|Creating-a-Roam-project]] on how to create a Roam project.
