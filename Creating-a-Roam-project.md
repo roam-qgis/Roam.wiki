@@ -1,5 +1,4 @@
-Project Layout
-===================
+# Project Layout
 
 Roam projects all live in the ``projects\`` folder in the Roam install location.
 
@@ -25,127 +24,132 @@ A form folder must have a matching name in ``settings.config`` and contain the f
 	icon.png
 	.\help\ (optional)
 
-Settings.Config
-================
+# Settings.Config
 
 The project settings.config file contains all the configuration that Roam needs for the form.  The file format is YAML.
 
 **NOTE: YAML is sensitive to tabs. [Why!?](http://www.yaml.org/faq.html) Make sure you are using spaces to indent. Also make sure you use a decent editor (Notepad++, Sublime, Vim, VS, etc) anything besides Notepad really, but you already do that.**
 
-Title and Description
-----------------------
+## Title and Description
 
 The minimum data the settings.config file must contain is a title and description:
 
-	title: 'Tree Inspection (Sample)'
-	description: Sample tree inspection module
+```python
+title: 'Tree Inspection (Sample)'
+description: Sample tree inspection module
+```
 
 If a settings.config only contains a title and description,  a project with no forms will be created.  A project with no forms can still be loaded and viewed.  Handy for a info only project.
 
-Select Layers
-----------------------
+## Select Layers
 
 To control which layers will show up in the info panel when using the select tool you can add a selectlayers: key.  
 
-	title: 'Tree Inspection (Sample)'
-	description: Sample tree inspection module
+```python
+title: 'Tree Inspection (Sample)'
+description: Sample tree inspection module
 
-	# List each layer that can be "selected". 
-	# The order is respected in the info panel. 
-	# Any layers with spaces in their names must be wrapped in ' '
-	selectlayers:
-	    - Trees
-	    - 'Property Boundaries'
-	    - 'Main Roads'
+# List each layer that can be "selected". 
+# The order is respected in the info panel. 
+# Any layers with spaces in their names must be wrapped in ' '
+selectlayers:
+    - Trees
+    - 'Property Boundaries'
+    - 'Main Roads'
+```
 
 If this is not found in the ``settings.config`` file all layers will be selectable and the order is based on the project file order.
 
-Forms
-----------------------
+## Forms
 
 All forms are found under the ``forms:`` key.  The basic layout of form config is:
 
-	forms:
-	  trees:                       # Must have a matching folder and unique
-	    layer: Trees               #Layer name in QGIS project
-	    label: Tree Inspection     # Label shown in Roam interface
-	    type: 'auto'               # Form type. Can be 'auto'
-	    display: |                 # Display expression show in the info panel
-	      [% "Botname" %]
-	    widgets:                   # List of widgets defined for this form.
-	      .... # Widgets listed here.
+```python
+forms:
+  trees:                       # Must have a matching folder and unique
+    layer: Trees               #Layer name in QGIS project
+    label: Tree Inspection     # Label shown in Roam interface
+    type: 'auto'               # Form type. Can be 'auto'
+    display: |                 # Display expression show in the info panel
+      [% "Botname" %]
+    widgets:                   # List of widgets defined for this form.
+      .... # Widgets listed here.
+```
 
 The ``layer:`` key tells roam which layer this form is bound to. One layer can have many forms in Roam.  This allows for a project to have different views (forms) into the data model.   An example might be a asset table where all the different asset type information is in a single table rather then different layers.  You could then have a Trees form, and also a Bin form which both point to the same layer just different columns. 
 
 An example of this setup might be:
 
-	forms:
-	  Bins:
-	    layer: Assets
-	    label: Bin  
-	    type: 'auto'               
-	    display: |                 
-	      [% "Botname" %]
-	    widgets:                   
-	      .... # Widgets listed here.
-	  Trees:
-	    layer: Assets
-	    label: Tree    
-	    type: 'auto'               
-	    display: |                 
-	      [% "Botname" %]
-	    widgets:                   
-	      .... # Widgets listed here.
+```python
+forms:
+  Bins:
+    layer: Assets
+    label: Bin  
+    type: 'auto'               
+    display: |                 
+      [% "Botname" %]
+    widgets:                   
+      .... # Widgets listed here.
+  Trees:
+    layer: Assets
+    label: Tree    
+    type: 'auto'               
+    display: |                 
+      [% "Botname" %]
+    widgets:                   
+      .... # Widgets listed here.
+```
 
 This would then show up as two different forms.
 
-Widgets 
-=====================
+# Widgets 
 
 All forms in Roam are made up of widgets. Most widgets allow for data entry, some are just visual (group box, horizontal line, etc).   Each widget contains its own config section under the `config:` key. 
 
 Note: Inline comments marked as #
 Note: The order of the keys do not matter
 
-	forms:
-	  Trees
-	    layer: MyLayer
-	    label: UI Label
-	    type: 'auto'
-	    widgets:
-		- widget: {widgettype}              
-		  field: {fieldname}:               # Only one entry per field
-		  name: 'Display Name'              # optional - default {fieldname}
-		  hidden: false                     # optional - default false
-		  read-only-rules: [editing]        # optional. Values are: always, insert, editing
-		  required: false                   # optional - default false
-		  default: {value}                  # optional - See default section
-		  rememberlastvalue: true           # optional - Adds option to remember values
-		  config:                           # Optional for some widget
-		     {widget config}                # Config for the widget
+```python
+forms:
+  Trees
+    layer: MyLayer
+    label: UI Label
+    type: 'auto'
+    widgets:
+	- widget: {widgettype}              
+	  field: {fieldname}:               # Only one entry per field
+	  name: 'Display Name'              # optional - default {fieldname}
+	  hidden: false                     # optional - default false
+	  read-only-rules: [editing]        # optional. Values are: always, insert, editing
+	  required: false                   # optional - default false
+	  default: {value}                  # optional - See default section
+	  rememberlastvalue: true           # optional - Adds option to remember values
+	  config:                           # Optional for some widget
+	     {widget config}                # Config for the widget
+```
 
-Default Values 
-----------------------
+## Default Values 
 
 Widgets may also contain a default values.
 
-	default: {value}
+```python
+default: {value}
 
-	default: %USERNAME%                 # All environment variables are expanded.
+default: %USERNAME%                 # All environment variables are expanded.
 
-	default: '[% $now %]'               # QGIS expression are enclosed in [% %]
+default: '[% $now %]'               # QGIS expression are enclosed in [% %]
 
-	default: |                          # Or as a yaml literal if quotes need to be used.
-	  [% format_date($now, 'ddMMyyyyhhmmss') %]
+default: |                          # Or as a yaml literal if quotes need to be used.
+  [% format_date($now, 'ddMMyyyyhhmmss') %]
 
-	default:
-	    type: spatial-query
-	    layer: Cadastre
-	    op: contains
-	    field: MAP_KEY
+default:
+    type: spatial-query
+    layer: Cadastre
+    op: contains
+    field: MAP_KEY
+```
 
-Widget Types
-----------------------
+## Widget Types
 
 Supported widget types are:
 
@@ -159,74 +163,89 @@ Supported widget types are:
 
 Each widget type contains its own widget config.  These are found under the ``config:`` key for each widget.
 
-List
-    List based on string list:
+### List
+List based on string list:
 
-	config:
-	  allownull: false                  # optional - default
-	  list:
-	    items:
-	    - 'Sub Type;Desc '              # ; can be used to show description
-	    - 'Sub Type2;Test'
-	    - 'Sub Type3'
+```python
+config:
+  allownull: false                  # optional - default
+  list:
+    items:
+    - 'Sub Type;Desc '              # ; can be used to show description
+    - 'Sub Type2;Test'
+    - 'Sub Type3'
+```
 
-    List based on layer:
+List based on layer:
 
-	config:
-	  allownull: false
-	  layer:
-	    layer: 'MyLayer'
-	    key: 'COL1'                     # Column for display
-	    value: 'COL2'                   # Value that is stored in the layer
-	    filter: |                       # Optional - | means literal string. This must be used.
-		"name" = 'nw'               # Expression must be on new line nested after |
+```python
+config:
+  allownull: false
+  layer:
+    layer: 'MyLayer'
+    key: 'COL1'                     # Column for display
+    value: 'COL2'                   # Value that is stored in the layer
+    filter: |                       # Optional - | means literal string. This must be used.
+	"name" = 'nw'               # Expression must be on new line nested after |
+```
 
-Image
+### Image
 
-	config:
-	   defaultlocation: '%USERPROFILE%\Pictures' # Image picker location
+```python
+config:
+   defaultlocation: '%USERPROFILE%\Pictures' # Image picker location
+```
 
-Text, TextBlock
+### Text, TextBlock
 
-	NO WIDGET CONFIG
+```
+NO WIDGET CONFIG
+```
 
-Date
+### Date
 
-	NO WIDGET CONFIG
+```
+NO WIDGET CONFIG
+```
 
-Checkbox
+### Checkbox
 
-	config:
-	    checkedvalue: 1                 # value to store when checked
-	    uncheckedvalue: 0               # value to store when unchecked
+```python
+config:
+    checkedvalue: 1                 # value to store when checked
+    uncheckedvalue: 0               # value to store when unchecked
+```
 
-Examples
+### Examples
 
 Example list:
 
-	widgets:
-	  - widget: List
-	    field: Asset_Sub_Type
-	    required: false
-	    name: 'Asset Sub Type'
-	    default: 'Sub Type2'
-	    config:
-	      allownull: false
-	      orderbyvalue: false
-	      list:
-		items:
-		- 'Sub Type;Desc '
-		- 'Sub Type2;Test'
-		- 'Sub Type3'
+```python
+widgets:
+  - widget: List
+    field: Asset_Sub_Type
+    required: false
+    name: 'Asset Sub Type'
+    default: 'Sub Type2'
+    config:
+      allownull: false
+      orderbyvalue: false
+      list:
+	items:
+	- 'Sub Type;Desc '
+	- 'Sub Type2;Test'
+	- 'Sub Type3'
+```
 
 Example checkbox:
 
-	widgets:
-	  - widget: Checkbox
-	    field: has_powerlines:
-	    required: false
-	    name: 'Is there powerlines?'
-	    config:
-		checkedvalue: True
-		uncheckedvalue: False
-
+```python
+widgets:
+  - widget: Checkbox
+    field: has_powerlines:
+    required: false
+    name: 'Is there powerlines?'
+    config:
+	checkedvalue: True
+	uncheckedvalue: False
+```
