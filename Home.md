@@ -8,5 +8,5 @@ See [[Creating a Roam project|1.1-Creating-a-Roam-project]] on how to create a R
 
 Created and supported by [Digital Mapping Solutions](http://www.mapsolutions.com.au) 
 
-![logo](images/dms)
+![logo](images/dms.png)
 
