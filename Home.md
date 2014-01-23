@@ -1,7 +1,9 @@
-This wiki will contain information on how to use and create projects in IntraMaps Roam.
+IntraMaps Roam is a simple data collection application built using QGIS.
 
 See the [[User Guide|User-Guide]] for a guide on using Roam.
 
 OR
 
 See [[Creating a Roam project|Creating-a-Roam-project]] on how to create a Roam project.
+
+Created by Digital Mapping Solutions ![]()
