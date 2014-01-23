@@ -1,6 +1,6 @@
 IntraMaps Roam is a simple data collection application built using QGIS.
 
-![a](https://photos-2.dropbox.com/t/0/AADFM-a9APa22xsLz2tBhg7A9c8XEgt0g2nsbkgi2eT9ZA/12/6170988/png/1024x768/3/1390438800/0/2/select.png/DJxih-CTI-pY-i_ShkXAV4PX9yM_EuzEzcJ2BBXK4hE)
+![a](http://i.imgur.com/F4TZScJ.png)
 
 ## User?
 
@@ -18,4 +18,4 @@ You can find notes on building the application [[here|Building]] and a run down 
 
 Created and supported by [Digital Mapping Solutions](http://www.mapsolutions.com.au) 
 
-![logo](images/dms.png)
+![logo](https://github.com/DMS-Aus/Roam/wiki/images/dms.png)
