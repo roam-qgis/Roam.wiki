@@ -6,4 +6,6 @@ OR
 
 See [[Creating a Roam project|Creating-a-Roam-project]] on how to create a Roam project.
 
-Created by Digital Mapping Solutions ![]()
+Created and supported by [Digital Mapping Solutions](http://www.mapsolutions.com.au) 
+
+![]()
