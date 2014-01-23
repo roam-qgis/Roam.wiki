@@ -8,7 +8,7 @@ See the [[User Guide|2.1-User-Guide]] for a guide on using Roam.
 
 ## Project Admin?
 
-See [[Creating a Roam project|1.1-Creating-a-Roam-project]] on how to create a Roam project.
+See [[Creating a IntraMap Roam project|1.1-Creating-a-Roam-project]] on how to create a IntraMaps Roam project.
 
 ## Developer?
 
