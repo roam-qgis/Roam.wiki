@@ -8,4 +8,4 @@ See [[Creating a Roam project|Creating-a-Roam-project]] on how to create a Roam 
 
 Created and supported by [Digital Mapping Solutions](http://www.mapsolutions.com.au) 
 
-![]()
+![](images/dms.png)
