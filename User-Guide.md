@@ -1,0 +1,1 @@
+This user guide will give a workflow overview for using the IntraMaps Roam application.  It provides an overview of all the tools and basic usage of the application.
