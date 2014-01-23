@@ -1,10 +1,10 @@
 - [[Home]]
 
 **User?**
-- [[User Guide|User-Guide]]
+- [[User Guide|2.1-User-Guide]]
 
 **Admin?**
-- [[Creating a project|Creating-a-Roam-Project]]
+- [[Creating a project|1.1-Creating-a-Roam-project]]
 
 **Developer?**
 - [[Building Roam|Building]]
