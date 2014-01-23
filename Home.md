@@ -1,4 +1,4 @@
-IntraMaps Roam is a simple data collection application built using QGIS.
+****IntraMaps Roam is a simple data collection application built using QGIS.
 
 See the [[User Guide|2.1-User-Guide]] for a guide on using Roam.
 
