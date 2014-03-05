@@ -1,3 +1,15 @@
+SETTING QGIS VERSION
+==============================
+First set your QGIS home path and version in `setenv.bat`.  The default will look in `C:\OSGeo4W`
+```
+...
+SET OSGEO4W_ROOT=C:\OSGeo4W
+SET QGISNAME=qgis
+SET QGIS=%OSGEO4W_ROOT%\apps\%QGISNAME%
+set QGIS_PREFIX_PATH=%QGIS%
+...
+```
+
 BUILDING
 ===============================
 
@@ -27,6 +39,9 @@ before running ``setupdev.bat``
 PACKAGING
 ======================
 
+IntraMaps Roam is built as a standalone fully packaged Python application.  QGIS is not required on the client machine and only on the machine that builds Roam from source.
+
 1. Run `package.bat`
 2. Errors will be in the shell, everything else in package.log
-3. Output will be in `dist\`
+3. Final output will be in `dist\`
+4. Everything in `dist\` can be copied to the client machine and installed.
