@@ -1,4 +1,5 @@
 - [[Home]]
+- [[FAQ]]
 
 **User?**
 - [[User Guide|2.1-User-Guide]]
