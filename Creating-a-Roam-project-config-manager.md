@@ -1,4 +1,4 @@
-## Quick run down on the config manager
+## What is the Config Manager?
 
 The recommended way to create IntraMaps Roam projects is to use the Conig Manager. The config manager will allow you to create and manage new projects and forms.
 
@@ -17,3 +17,19 @@ The map item under each Project folder will load a map view of the QGIS project 
 {image}
 
 Selecting the Forms item will allow you to create a new data entry form for Roam.  Data entry forms are only supported on Point layers currently, however lines and polygons are planned.  If your QGIS project doesn't include any layers a note will be displayed explaining what to do.
+
+**NOTE** Remember to always save your project using the Save Project button.
+
+# Creating a new project
+
+1. Select the Projects tree item
+2. Click the add button {image}
+3. The config manager will ask you for a new folder name. _All Roam projects are stored as folders in the `projects` folder. Folder names must be unique_
+4. Roam will create a new project in the `projects` folder.
+5. Edit the title and description.
+
+## Adding QGIS layer
+1. Select the project node.  Will be selected if you created a new project.
+2. Click the Open In QGIS button {image}.  Config manager will watch for changes to the QGIS project.
+3. QGIS will be loaded and you are able to add your own layers. _Remember to use the Save.. Project button in QGIS_
+4. Tell Config Manager to reload the QGIS project.
