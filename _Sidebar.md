@@ -2,7 +2,7 @@
 - [[FAQ]]
 
 **User?**
-- [[User Guide|2.1-User-Guide]]
+- [[User Guide|User-Guide]]
 
 **Admin?**
 - [[Creating a project|1.1-Creating-a-Roam-project]]
