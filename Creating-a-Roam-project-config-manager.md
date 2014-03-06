@@ -1,3 +1,5 @@
+## Quick run down on the config manager
+
 The recommended way to create IntraMaps Roam projects is to use the Conig Manager. The config manager will allow you to create and manage new projects and forms.
 
 Open the IntraMaps Roam Config Manager using `Roam Config Manager.exe`
