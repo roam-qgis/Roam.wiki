@@ -10,3 +10,8 @@ All projects that Roam finds in the `projects` folder will be listed under the P
 
 {image}
 
+The map item under each Project folder will load a map view of the QGIS project this Roam project is using. The map view is for a quick reference about the project. 
+
+{image}
+
+Selecting the Forms item will allow you to create a new data entry form for Roam.  Data entry forms are only supported on Point layers currently, however lines and polygons are planned.  If your QGIS project doesn't include any layers a note will be displayed explaining what to do.
