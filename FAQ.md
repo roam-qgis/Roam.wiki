@@ -2,6 +2,8 @@
 
 Current IntraMaps Roam only runs on Windows based devices (tablet or desktop)
 
+**Note:** Not Windows RT devices.
+
 ## No Android?
 
 On the wish list. The gaol would be to have QGIS complied against Qt5 and use the new QML2 for a slick interface.  Roam as is, using QWidgets, could be ported to Android once two things are worked out:
