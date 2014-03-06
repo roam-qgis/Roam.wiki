@@ -11,7 +11,7 @@ On the wish list. The gaol would be to have QGIS complied against Qt5 and use th
 
 ## Only point capture?
 
-Not in the first release but planned see ticket [[#62|https://github.com/DMS-Aus/Roam/issues/62]]
+Yes only in the first release but lines and polygons are planned, see ticket [[#62|https://github.com/DMS-Aus/Roam/issues/62]]
 
 ## Do I need to install QGIS or Python on the client?
 
