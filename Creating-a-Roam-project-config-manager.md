@@ -41,3 +41,11 @@ In Roam select layers are layers that are enabled for selection for using the se
 
 Data entry forms can also only be added for enabled select layers.  Remember to tick the layer that you would like to do data entry on.
 
+{image}
+
+## Adding a new form
+1. Select the Forms tree item
+2. Select the Add New button {image}
+3. Roam will ask for a new form folder name _Like projects Roam forms are based on folders_
+4. Update the name of the form
+5. Select the layer for data entry
