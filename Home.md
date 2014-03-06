@@ -6,7 +6,7 @@ See the [[FAQ|FAQ]] for the most common questions.
 
 ## User?
 
-See the [[User Guide|2.1-User-Guide]] for a guide on using Roam.
+See the [[User Guide|User-Guide]] for a guide on using Roam.
 
 ## Project Admin?
 
