@@ -28,8 +28,16 @@ Selecting the Forms item will allow you to create a new data entry form for Roam
 4. Roam will create a new project in the `projects` folder.
 5. Edit the title and description.
 
-## Adding QGIS layer
+## Adding QGIS layers
 1. Select the project node.  Will be selected if you created a new project.
 2. Click the Open In QGIS button {image}.  Config manager will watch for changes to the QGIS project.
 3. QGIS will be loaded and you are able to add your own layers. _Remember to use the Save.. Project button in QGIS_
 4. Tell Config Manager to reload the QGIS project.
+
+## Adding select layers
+In Roam select layers are layers that are enabled for selection for using the select tool and will have attribute information displayed in Roam. Any layers not ticked in the Select Layers list will be ignored.
+
+1. Tick the box for each layer that should be selectable  
+
+Data entry forms can also only be added for enabled select layers.  Remember to tick the layer that you would like to do data entry on.
+
