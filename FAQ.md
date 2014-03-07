@@ -4,6 +4,12 @@ Current IntraMaps Roam only runs on Windows based devices (tablet or desktop)
 
 **Note:** Not Windows RT devices.
 
+## Could it run on Linux and OS X
+
+Sure but at the moment the setup.py and build scripts are built for Windows.  There isn't a lot of Windows only things in the core code base and those can be abstracted out.  `py2so` and `py2app` could be used for the other platforms to create a bundled app.
+
+Also see the `run_from_source.bat` file to see an example of running it from the src folder.
+
 ## No Android?
 
 On the wish list. The gaol would be to have QGIS complied against Qt5 and use the new QML2 for a slick interface.  Roam as is, using QWidgets, could be ported to Android once two things are worked out:
