@@ -14,7 +14,7 @@ Pull requests welcome for this.
 
 ## No Android?
 
-On the wish list. The gaol would be to have QGIS complied against Qt5 and use the new QML2 for a slick interface.  Roam as is, using QWidgets, could be ported to Android once two things are worked out:
+On the wish list. The goal would be to have QGIS complied against Qt5 and use the new QML2 for a slick interface.  Roam as is, using QWidgets, could be ported to Android once two things are worked out:
 
 1. Building QGIS libs for android
 2. Creating a Python application for Android using the QGIS libs
