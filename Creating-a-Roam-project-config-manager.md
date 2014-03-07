@@ -6,24 +6,26 @@ Open the IntraMaps Roam Config Manager using `Roam Config Manager.exe`
 
 The tree view on the left side will list the available projects that Roam has found.  The Roam tree item will display the Roam Config Manager main page with information about Roam itself and how to get started.
 
-{image}
+![logo](https://github.com/DMS-Aus/Roam/wiki/images/config_home.png)
 
 All projects that Roam finds in the `projects` folder will be listed under the Projects item. Selecting a project item will load the project allowing you to configure layers and forms for the project.
 
-{image}
+![logo](https://github.com/DMS-Aus/Roam/wiki/images/config_projectinfo.png)
 
 The map item under each Project folder will load a map view of the QGIS project this Roam project is using. The map view is for a quick reference about the project. 
 
-{image}
+![logo](https://github.com/DMS-Aus/Roam/wiki/images/config_map.png)
 
 Selecting the Forms item will allow you to create a new data entry form for Roam.  Data entry forms are only supported on Point layers currently, however lines and polygons are planned.  If your QGIS project doesn't include any layers a note will be displayed explaining what to do.
+
+![logo](https://github.com/DMS-Aus/Roam/wiki/images/config_form.png)
 
 **NOTE** Remember to always save your project using the Save Project button.
 
 # Creating a new project
 
 1. Select the Projects tree item
-2. Click the add button {image}
+2. Click the add button ![logo](https://github.com/DMS-Aus/Roam/wiki/images/config_add.png)
 3. The config manager will ask you for a new folder name. _All Roam projects are stored as folders in the `projects` folder. Folder names must be unique_
 4. Roam will create a new project in the `projects` folder.
 5. Edit the title and description.
@@ -53,7 +55,7 @@ you can replace the splash.png file with anything you like.  Roam uses splash.pn
 
 ## Adding a new form
 1. Select the Forms tree item
-2. Select the Add New button {image}
+2. Select the Add New button ![logo](https://github.com/DMS-Aus/Roam/wiki/images/config_add.png)
 3. Roam will ask for a new form folder name _Like projects Roam forms are based on folders_
 4. Update the name of the form
 5. Select the layer for data entry
