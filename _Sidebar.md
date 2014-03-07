@@ -1,14 +1,15 @@
+**Getting Started**
 - [[Home]]
 - [[FAQ]]
 - [[Instaling|installing]]
 
-**User?**
+**User**
 - [[User Guide|User-Guide]]
 
-**Admin?**
+**Project Admin**
 - [[Creating and managing projects|Creating-a-Roam-project-config-manager]]
 - [[The Roam project spec|1.1-Creating-a-Roam-project]]
 
-**Developer?**
+**Developer**
 - [[Building Roam|Building]]
 - [[Source Layout|SourceLayout]]
