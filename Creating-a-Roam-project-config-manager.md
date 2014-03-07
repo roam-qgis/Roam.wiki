@@ -43,9 +43,40 @@ Data entry forms can also only be added for enabled select layers.  Remember to 
 
 {image}
 
+## Changing the splash image
+
+Currently there is no way in the config manager to change the project splash however by clicking on the Open Project Folder hyperlink 
+
+{image}
+
+you can replace the splash.png file with anything you like.  Roam uses splash.png as a convention so remember to always keep that name.
+
 ## Adding a new form
 1. Select the Forms tree item
 2. Select the Add New button {image}
 3. Roam will ask for a new form folder name _Like projects Roam forms are based on folders_
 4. Update the name of the form
 5. Select the layer for data entry
+
+### Adding attributes to the form
+1. Select the Add Attribute button
+2. Fill in the relevent fields for each attribute added
+3. Select the contol type.
+
+When a attributes control type changes it will also add an extra informtion that control needs.  For example, lists require more information before they can be created in Roam.
+
+{image}
+
+### Previewing the form
+
+Forms can be previewed wihtout having to load Roam.  Simply use the Preview tab on the Form page to enable preview mode.  No defaults are loaded in preview mode but widgets will behave how they would when running Roam.
+
+### Changing the form icon
+
+Currently there is no way in the config manager to change the form icon however by clicking on the Form Folder hyperlink 
+
+{image}
+
+you can replace the icon.png file with anything you like.  Roam uses icon.png as a convention so remember to always keep that name.
+
+

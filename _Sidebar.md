@@ -1,5 +1,6 @@
 - [[Home]]
 - [[FAQ]]
+- [[Instaling]]
 
 **User?**
 - [[User Guide|User-Guide]]

@@ -4,17 +4,21 @@ IntraMaps Roam is a simple data collection application built using QGIS. IntraMa
 
 See the [[FAQ|FAQ]] for the most common questions.
 
-## User?
+## Getting started
+
+[[Installing|installing.md]] IntraMaps Roam is the first step to take, after that follow the guides below.
+
+## User
 
 See the [[User Guide|User-Guide]] for a guide on using Roam.
 
-## Project Admin?
+## Project Admin
 
 See [[Creating a IntraMap Roam project using the config manager|Creating-a-Roam-project-config-manager]] on how to create a IntraMaps Roam project using the IntraMaps Roam Config Manager.
 
 The recommended way to build a project is using the config manager however they can also be built by hand by following [[Creating a IntraMap Roam project|1.1-Creating-a-Roam-project]]
 
-## Developer?
+## Developer
 
 You can find notes on building the application [[here|Building]] and a run down of the project code layout [[here|SourceLayout]]
 
