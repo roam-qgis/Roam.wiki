@@ -16,7 +16,7 @@ See the [[User Guide|User-Guide]] for a guide on using Roam.
 
 See [[Creating a IntraMap Roam project using the config manager|Creating-a-Roam-project-config-manager]] on how to create a IntraMaps Roam project using the IntraMaps Roam Config Manager.
 
-The recommended way to build a project is using the config manager however they can also be built by hand by following [[Creating a IntraMap Roam project|1.1-Creating-a-Roam-project]]
+The recommended way to build a project is using the config manager however they can also be built by hand by following [[The Roam project spec|1.1-Creating-a-Roam-project]]
 
 ## Developer
 
