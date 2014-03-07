@@ -6,7 +6,7 @@ See the [[FAQ|FAQ]] for the most common questions.
 
 ## Getting started
 
-[[Installing|installing.md]] IntraMaps Roam is the first step to take, after that follow the guides below.
+[[Installing|installing]] IntraMaps Roam is the first step to take, after that follow the guides below.
 
 ## User
 
