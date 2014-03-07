@@ -85,4 +85,19 @@ Currently there is no way in the config manager to change the form icon however 
 
 you can replace the icon.png file with anything you like.  Roam uses icon.png as a convention so remember to always keep that name.
 
+## Missing UI features
 
+Currently most, but not all, the features that a Roam forms supports is exposed in the config manager.  An example of two that are missing is: remembering the last value for a field, and complex default value types.  By editing the `settings.config` file you can add these features after you have built the form.
+
+The following is an example of a complex default value for a widget.
+
+```
+default:
+    type: layer-value
+    layer: Cadastre
+    expression: |
+       'within($geometry, buffer($roamgeometry, 10)'
+    field: MAP_KEY
+```
+
+By adding `rememberlastvalue: true` to a widget config will add the ability to remember the value between form sessions.
