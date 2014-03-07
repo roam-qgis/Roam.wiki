@@ -45,7 +45,7 @@ In Roam select layers are layers that are enabled for selection for using the se
 
 Data entry forms can also only be added for enabled select layers.  Remember to tick the layer that you would like to do data entry on.
 
-![logo](https://github.com/DMS-Aus/Roam/wiki/images/config_selectlayers.png)
+![logo](https://github.com/DMS-Aus/Roam/wiki/images/config_selectlayer.png)
 
 ## Changing the splash image
 
