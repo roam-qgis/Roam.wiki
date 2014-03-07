@@ -18,6 +18,8 @@ The map item under each Project folder will load a map view of the QGIS project 
 
 Selecting the Forms item will allow you to create a new data entry form for Roam.  Data entry forms are only supported on Point layers currently, however lines and polygons are planned.  If your QGIS project doesn't include any layers a note will be displayed explaining what to do.
 
+![logo](https://github.com/DMS-Aus/Roam/wiki/images/config_formlist.png)
+
 ![logo](https://github.com/DMS-Aus/Roam/wiki/images/config_form.png)
 
 **NOTE** Remember to always save your project using the Save Project button.
@@ -32,7 +34,7 @@ Selecting the Forms item will allow you to create a new data entry form for Roam
 
 ## Adding QGIS layers
 1. Select the project node.  Will be selected if you created a new project.
-2. Click the Open In QGIS button {image}.  Config manager will watch for changes to the QGIS project.
+2. Click the Open In QGIS button ![logo](https://github.com/DMS-Aus/Roam/wiki/images/config_openqgis.png).  Config manager will watch for changes to the QGIS project.
 3. QGIS will be loaded and you are able to add your own layers. _Remember to use the Save.. Project button in QGIS_
 4. Tell Config Manager to reload the QGIS project.
 
@@ -43,13 +45,13 @@ In Roam select layers are layers that are enabled for selection for using the se
 
 Data entry forms can also only be added for enabled select layers.  Remember to tick the layer that you would like to do data entry on.
 
-{image}
+![logo](https://github.com/DMS-Aus/Roam/wiki/images/config_selectlayers.png)
 
 ## Changing the splash image
 
-Currently there is no way in the config manager to change the project splash however by clicking on the Open Project Folder hyperlink 
+Currently there is no way in the config manager to change the project splash however by clicking on the Open Project Folder button
 
-{image}
+![logo](https://github.com/DMS-Aus/Roam/wiki/images/config_openfolder.png)
 
 you can replace the splash.png file with anything you like.  Roam uses splash.png as a convention so remember to always keep that name.
 
@@ -67,17 +69,19 @@ you can replace the splash.png file with anything you like.  Roam uses splash.pn
 
 When a attributes control type changes it will also add an extra informtion that control needs.  For example, lists require more information before they can be created in Roam.
 
-{image}
+![logo](https://github.com/DMS-Aus/Roam/wiki/images/config_list.png)
 
 ### Previewing the form
 
 Forms can be previewed wihtout having to load Roam.  Simply use the Preview tab on the Form page to enable preview mode.  No defaults are loaded in preview mode but widgets will behave how they would when running Roam.
 
+![logo](https://github.com/DMS-Aus/Roam/wiki/images/config_preview.png)
+
 ### Changing the form icon
 
 Currently there is no way in the config manager to change the form icon however by clicking on the Form Folder hyperlink 
 
-{image}
+![logo](https://github.com/DMS-Aus/Roam/wiki/images/config_formfolder.png)
 
 you can replace the icon.png file with anything you like.  Roam uses icon.png as a convention so remember to always keep that name.
 
