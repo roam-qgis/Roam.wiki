@@ -6,7 +6,8 @@
 - [[User Guide|User-Guide]]
 
 **Admin?**
-- [[Creating a project|1.1-Creating-a-Roam-project]]
+- [[Creating and managing projects|Creating-a-Roam-project-config-manager]]
+- [[The Roam project spec|1.1-Creating-a-Roam-project]]
 
 **Developer?**
 - [[Building Roam|Building]]
