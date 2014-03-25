@@ -1,4 +1,4 @@
-Installing Roam is as simple as running [[IntraMaps Roam 2.0.exe|https://github.com/DMS-Aus/Roam/releases/download/v2.0/IntraMaps.Roam.2.0.exe]]. IntraMaps Roam installs into `C:\IntraMaps Roam` by default.  This installer can be used on the admin machine and also on each client.
+Installing Roam is as simple as running [[IntraMaps Roam 2.0.exe|https://github.com/DMS-Aus/Roam/releases]]. IntraMaps Roam installs into `C:\IntraMaps Roam` by default.  This installer can be used on the admin machine and also on each client.
 
 **Note:** QGIS is not needed on the client machine, only on the admin machine.
 
@@ -17,6 +17,6 @@ Installing a project on a device is just a matter of copying the folder from the
 
 ### Don't like the .exe installer?
 
-IntraMaps Roam can also be downloaded from [[IntraMaps Roam 2.0.zip|https://github.com/DMS-Aus/Roam/releases/download/v2.0/IntraMaps.Roam.2.0.zip]] which includes everything the installer does just without the installer. You may use this to create your own install and setup process.
+IntraMaps Roam can also be downloaded from [[IntraMaps Roam 2.0.zip|https://github.com/DMS-Aus/Roam/releases]] which includes everything the installer does just without the installer. You may use this to create your own install and setup process.
 
 
