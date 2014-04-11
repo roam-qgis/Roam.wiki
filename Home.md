@@ -9,6 +9,10 @@ See the [[FAQ|FAQ]] for the most common questions.
 
 [[Installing|installing]] IntraMaps Roam is the first step to take, after that follow the guides below.
 
+## What's New
+
+[[2.2 (Upcoming)|Features-2.1]]
+
 ## User
 
 See the [[User Guide|User-Guide]] for a guide on using Roam.
