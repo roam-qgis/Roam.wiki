@@ -1,4 +1,4 @@
-List of new features in IntraMaps Roam 2.1
+List of new features and changes in IntraMaps Roam 2.1
 
 # Major Features
 
