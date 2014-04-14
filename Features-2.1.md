@@ -6,8 +6,14 @@ List of new features in IntraMaps Roam 2.1
 - Drawing pad
 - Camera (Windows only)
 - GPS page
-- API clean up and extras (access to GPS on forms etc)
 - Translation support
+- API clean up and extras (access to GPS on forms etc)
+
+# Minor Changes
+- New action picker banner.
+- Form selected replaced with button
+
+# Major Features
 
 ## Poylgons and lines
 Polygon and line capture is now possible. The capture tool will swap to point/line/polygon depending on the layer geometry type.
@@ -32,3 +38,18 @@ Basic GPS information is now exposed on the GPS page on the sidebar. *DOP values
 
 ![logo](https://github.com/DMS-Aus/Roam/wiki/images/gps_page.png)
 ![logo](https://github.com/DMS-Aus/Roam/wiki/images/gps_status.png)
+
+## Translation support
+Roam can now load Qt translation files from the i18n folder. Pull requests welcome for translations.
+
+# Minor Changes
+
+## New action picker banner.
+Roam now sports a new action picker panel that lists actions that can be taken at the time.  The panel is used for picking a form as well as selecting a image source.
+
+![logo](https://github.com/DMS-Aus/Roam/wiki/images/actionbanner.png)
+
+## Form selected replaced with button
+The form selection dropdown has been replaced with a tool button so it fits in the overall UI better.  The list view has been replaced with the new action picker banner.
+
+![logo](https://github.com/DMS-Aus/Roam/wiki/images/actionbanner_forms.png)
