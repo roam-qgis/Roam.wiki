@@ -4,7 +4,7 @@
 - [[Instaling|installing]]
 
 **What's New**
-- [[2.2 (Upcoming)|Features-2.1]]
+- [[2.1 (Upcoming)|Features-2.1]]
 
 **User**
 - [[User Guide|User-Guide]]
