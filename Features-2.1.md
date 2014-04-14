@@ -12,6 +12,8 @@ List of new features in IntraMaps Roam 2.1
 # Minor Changes
 - New action picker banner.
 - Form selected replaced with button
+- Blue GPS icon
+- Replace old PNG icons with new SVG blue set.
 
 # Major Features
 
