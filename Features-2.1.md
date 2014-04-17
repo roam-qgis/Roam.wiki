@@ -50,7 +50,7 @@ Roam can now load Qt translation files from the i18n folder. Pull requests welco
 ## Legend
 Roam now includes a legend page for viewing a simple auto generated legend from the map.
 
-![logo](https://github.com/DMS-Aus/Roam/wiki/images/gps_page.png)
+![logo](https://github.com/DMS-Aus/Roam/wiki/images/legend.png)
 
 Adding 
 
