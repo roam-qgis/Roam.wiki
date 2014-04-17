@@ -11,12 +11,14 @@ List of new features and changes in IntraMaps Roam 2.1
 - Translation support
 - API clean up and extras (access to GPS on forms etc)
 - Legend page
+- Linux support
 
 # Minor Changes
 - New action picker banner.
 - Form selected replaced with button
 - Blue GPS marker.
 - Replace old PNG icons with new SVG blue set.
+- New icons for config manager
 
 # Major Features
 
@@ -62,7 +64,6 @@ legendlayers:
 ```
 to the settings.config controls which layers are shown.  If this is not found all layers are shown. *Note*: Only vector layers.
 
-
 ## New action picker banner.
 Roam now sports a new action picker panel that lists actions that can be taken at the time.  The panel is used for picking a form as well as selecting a image source.
 
@@ -72,3 +73,6 @@ Roam now sports a new action picker panel that lists actions that can be taken a
 The form selection dropdown has been replaced with a tool button so it fits in the overall UI better.  The list view has been replaced with the new action picker banner.
 
 ![logo](https://github.com/DMS-Aus/Roam/wiki/images/actionbanner_forms.png)
+
+## Linux support
+Roam can be run from source on Linux using the `./build_linux.sh & ./run_linux.sh` command.  Linux support is only new and might need some tweaks to add better support. Tested only on Ubuntu 10.10.
