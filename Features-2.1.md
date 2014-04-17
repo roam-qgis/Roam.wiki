@@ -10,6 +10,7 @@ List of new features and changes in IntraMaps Roam 2.1
 - GPS page
 - Translation support
 - API clean up and extras (access to GPS on forms etc)
+- Legend page
 
 # Minor Changes
 - New action picker banner.
@@ -46,7 +47,21 @@ Basic GPS information is now exposed on the GPS page on the sidebar. *DOP values
 ## Translation support
 Roam can now load Qt translation files from the i18n folder. Pull requests welcome for translations.
 
-# Minor Changes
+## Legend
+Roam now includes a legend page for viewing a simple auto generated legend from the map.
+
+![logo](https://github.com/DMS-Aus/Roam/wiki/images/gps_page.png)
+
+Adding 
+
+```
+legendlayers:
+- layer1
+- layer2
+- layer3
+```
+to the settings.config for the project allow for control on which layers are shown.
+
 
 ## New action picker banner.
 Roam now sports a new action picker panel that lists actions that can be taken at the time.  The panel is used for picking a form as well as selecting a image source.
