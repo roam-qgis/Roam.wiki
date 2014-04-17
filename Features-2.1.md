@@ -60,7 +60,7 @@ legendlayers:
 - layer2
 - layer3
 ```
-to the settings.config for the project allow for control on which layers are shown.
+to the settings.config controls which layers are shown.  If this is not found all layers are shown. *Note*: Only vector layers.
 
 
 ## New action picker banner.
