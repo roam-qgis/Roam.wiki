@@ -12,6 +12,7 @@ List of new features and changes in IntraMaps Roam 2.1
 - API clean up and extras (access to GPS on forms etc)
 - Legend page
 - Linux support
+- Attribute Help
 
 # Minor Changes
 - New action picker banner.
@@ -76,3 +77,16 @@ The form selection dropdown has been replaced with a tool button so it fits in t
 
 ## Linux support
 Roam can be run from source on Linux using the `./build_linux.sh & ./run_linux.sh` command.  Linux support is only new and might need some tweaks to add better support. Tested only on Ubuntu 10.10.
+
+## Attribute Help
+Attributes in Roam forms can now have a hyper link that opens a help panel with custom help for the attribute.
+
+![logo](https://github.com/DMS-Aus/Roam/wiki/images/help.png)
+
+Help files are auto linked using `{fieldname}.html` convention from the `{formfolder}/help` folder.
+
+Full HTML and Javascript support.
+
+Relative paths work for loading images:
+
+`<a href="./Fig14.jpg"><img src="./Fig14.jpg"></a>`
