@@ -92,3 +92,12 @@ Full HTML and Javascript support.
 Relative paths work for loading images:
 
 `<a href="./Fig14.jpg"><img src="./Fig14.jpg"></a>`
+
+## GPS Logging and tracking
+
+GPS logging and tracking can be enabled by having a writeable layer named `gps_log` in your project file. This file can be anything QGIS can write. Each GPS position will be saved to layer. GPS information will also be saved to the layer when given the right field names.  
+
+Auto field name mapping supports the following:
+`x, y, z, user, localtime, latitude, longitude, elevation, speed, direction, pdop, vdop, hacc, vacc, time, fixMode, fixType, quality, satellitesUsed, status`
+
+**Tip:** use the following rule style to style the last 5 minutes of logging points `minute(age($now, "localtime")) < 5`
