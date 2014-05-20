@@ -1,7 +1,5 @@
 List of new features and changes in IntraMaps Roam 2.1
 
-**NOTE:** 2.1 is not in final release yet so features may change.
-
 # Major Features
 
 - Poylgons and lines
