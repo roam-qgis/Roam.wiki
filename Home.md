@@ -26,9 +26,3 @@ The recommended way to build a project is using the config manager however they 
 ## Developer
 
 You can find notes on building the application [[here|Building]] and a run down of the project code layout [[here|SourceLayout]]
-
-### Created by
-
-Created and supported by [Digital Mapping Solutions](http://www.mapsolutions.com.au) 
-
-![logo](https://github.com/DMS-Aus/Roam/wiki/images/dms.png)
