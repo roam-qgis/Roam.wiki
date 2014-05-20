@@ -2,15 +2,18 @@ List of new features and changes in IntraMaps Roam 2.1
 
 # Major Features
 
-- Poylgons and lines
+- Polygon and line capture support
+- Recapture geometry
 - Drawing pad
 - Camera (Windows only)
 - GPS page
 - Translation support
 - API clean up and extras (access to GPS on forms etc)
 - Legend page
-- Linux support
 - Attribute Help
+- GPS Logging and tracking
+- New `roam.api` module for public facing API.  Anything imported from this module will have stable API in 2.x releases.
+- Loading projects from other folders
 
 # Minor Changes
 - New action picker banner.
@@ -18,6 +21,7 @@ List of new features and changes in IntraMaps Roam 2.1
 - Blue GPS marker.
 - Replace old PNG icons with new SVG blue set.
 - New icons for config manager
+- Each `settings.config` file has now been renamed to match the settings name.  `form.config`, `roam.config`, `project.config`.  *Old settings.config method will continue to work after update*
 
 # Major Features
 
