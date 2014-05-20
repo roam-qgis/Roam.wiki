@@ -101,3 +101,5 @@ Auto field name mapping supports the following:
 `x, y, z, user, localtime, latitude, longitude, elevation, speed, direction, pdop, vdop, hacc, vacc, time, fixMode, fixType, quality, satellitesUsed, status`
 
 **Tip:** use the following rule style to style the last 5 minutes of logging points `minute(age($now, "localtime")) < 5`
+
+![gpslogging](https://github.com/DMS-Aus/Roam/wiki/images/gpslogging.png)
