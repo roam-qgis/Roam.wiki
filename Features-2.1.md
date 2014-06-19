@@ -65,7 +65,7 @@ legendlayers:
 - layer2
 - layer3
 ```
-to the settings.config controls which layers are shown.  If this is not found all layers are shown. *Note*: Only vector layers.
+to the project.config controls which layers are shown.  If this is not found all layers are shown. *Note*: Only vector layers.
 
 ## New action picker banner.
 Roam now sports a new action picker panel that lists actions that can be taken at the time.  The panel is used for picking a form as well as selecting a image source.
