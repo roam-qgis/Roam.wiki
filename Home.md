@@ -29,7 +29,7 @@ Roam 2.2 (master) will support a [[basic plugin model|Plugins]].
 
 ### Other useful titbits
 
-[[Links in Info Panels|info-links]]
+[[Links in Info Panels|Info-Links]]
 
 ## Developer
 
