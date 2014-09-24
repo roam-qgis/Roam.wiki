@@ -27,6 +27,10 @@ The recommended way to build a project is using the config manager however they 
 
 Roam 2.2 (master) will support a [[basic plugin model|Plugins]].
 
+### Other useful titbits
+
+[[Links in Info Panels|info-links]]
+
 ## Developer
 
 You can find notes on building the application [[here|Building]] and a run down of the project code layout [[here|SourceLayout]]
