@@ -22,6 +22,8 @@ List of new features and changes in IntraMaps Roam 2.2 (unreleased)
 
 ![multilist](https://github.com/DMS-Aus/Roam/wiki/images/multilist.png)
 
+* Search in list widgets.
+
 # Minor Changes
 * Logs now in new logs\ folder
 * Expand Info panel for more room.
