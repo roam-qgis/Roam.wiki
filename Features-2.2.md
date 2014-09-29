@@ -26,7 +26,7 @@ List of new features and changes in IntraMaps Roam 2.2 (unreleased)
 * Search in list widgets.
 
 # Minor Changes
-* Logs now in new logs\ folder
+* Logs now in new logs\ folder (Added by [[Heather|https://github.com/DMS-Aus/Roam/pull/141]])
 * Expand Info panel for more room.
 * [Other fixes](https://github.com/DMS-Aus/Roam/issues?q=milestone%3A%222.2+-+Plugins+and+Customisation%22+is%3Aclosed)
 
