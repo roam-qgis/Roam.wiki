@@ -6,12 +6,14 @@ List of new features and changes in IntraMaps Roam 2.2 (unreleased)
 * Forms on attribute forms (to support embedded forms with no geometry) 
 * Cleaner API for adding emended widgets on the form.
 * Support for enable/disable of capture, edit, edit geom modes on layers
-* Plugin model for extra side pages
-* Better link support in info panel
+* [[Plugin model for extra side pages|Plugins]]
+* [[Better link support in info panel|Info-Links]]
 * Image file saving support
+  * Images are now stored in the `_images` folder in the project folder. The file name is based on a date time stamp
 
 ## New Widgets
-* Option widget (row of buttons rather than list) 
+* Option widget (row of buttons rather than list)
+
 * Stepper buttons for numbers
 * Multi select lists (MultiList in ConfigManager)
 
@@ -20,3 +22,4 @@ List of new features and changes in IntraMaps Roam 2.2 (unreleased)
 * More random fixes on things.
 * Expand Info panel for more room.
 * [Other fixes](https://github.com/DMS-Aus/Roam/issues?q=milestone%3A%222.2+-+Plugins+and+Customisation%22+is%3Aclosed)
+
