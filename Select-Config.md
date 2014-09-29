@@ -28,4 +28,4 @@ selectlayerconfig:
 
 ### Info 1 and Info 2
 
-Info1 and Info2 blocks are only supported currently on SQL Server and is a growing feature so documentation is not complete yet.
+Info1 and Info2 blocks are only supported currently on SQL Server based layers and are a growing feature so documentation is not complete yet.
