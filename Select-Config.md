@@ -1,1 +1,27 @@
-Select Config
+Select config is a advanced section you can add to the `project.config` file, no UI as yet, to control how the select layers behave and what tools you can use.
+
+A select layer config entry looks like this
+
+```
+selectlayerconfig:
+  {layer name}:
+    {properties}
+```
+
+`{layer name}` must match a active select layer name
+
+### Setting active tools
+
+You can control the tools that are available for a given layer with the following config. 
+```
+selectlayerconfig:
+  pipes:
+    tools:
+    - edit_attributes
+    - edit_geom
+    - capture
+```
+
+* `edit_attribute` enable edit attribute support
+* `edit_geom` enable edit geometry support
+* `capture` enable capture support
