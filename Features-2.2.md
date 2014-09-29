@@ -11,10 +11,15 @@ List of new features and changes in IntraMaps Roam 2.2 (unreleased)
 
 ## New Widgets
 * Option widget (row of buttons rather than list)
+
 ![optionrow](https://github.com/DMS-Aus/Roam/wiki/images/optionrow.png)
+
 * Stepper buttons for numbers
+
 ![stepper](https://github.com/DMS-Aus/Roam/wiki/images/stepper.png)
+
 * Multi select lists
+
 ![multilist](https://github.com/DMS-Aus/Roam/wiki/images/multilist.png)
 
 # Minor Changes
