@@ -2,7 +2,6 @@ List of new features and changes in IntraMaps Roam 2.2 (unreleased)
 
 # Major Features
 * Built on QGIS 2.4
-
 * Info2 and Info1 block support
 * Forms on attribute forms (to support embedded forms with no geometry) 
 * Cleaner API for adding emended widgets on the form.
