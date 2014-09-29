@@ -3,8 +3,6 @@ List of new features and changes in IntraMaps Roam 2.2 (unreleased)
 # Major Features
 * Built on QGIS 2.4
 * Info2 and Info1 block support
-* Forms on attribute forms (to support embedded forms with no geometry) 
-* Cleaner API for adding emended widgets on the form.
 * Support for enable/disable of capture, edit, edit geom modes on layers
 * [[Plugin model for extra side pages|Plugins]]
 * [[Better link support in info panel|Info-Links]]
@@ -19,7 +17,9 @@ List of new features and changes in IntraMaps Roam 2.2 (unreleased)
 
 # Minor Changes
 * Logs now in new logs\ folder
-* More random fixes on things.
 * Expand Info panel for more room.
 * [Other fixes](https://github.com/DMS-Aus/Roam/issues?q=milestone%3A%222.2+-+Plugins+and+Customisation%22+is%3Aclosed)
 
+# API Changes
+* Forms on attribute forms (to support embedded forms with no geometry) 
+* Cleaner API for adding emended widgets on the form.
