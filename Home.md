@@ -11,9 +11,8 @@ See the [[FAQ|FAQ]] for the most common questions.
 
 ## What's New
 
-**[[2.1|Features-2.1]]**
-
-**[[2.2|Features-2.2]]**
+*  **[[2.1|Features-2.1]]**
+* **[[2.2|Features-2.2]]** (Unreleased)
 
 ## User
 
