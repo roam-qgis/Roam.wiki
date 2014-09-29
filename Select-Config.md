@@ -25,3 +25,7 @@ selectlayerconfig:
 * `edit_attribute` enable edit attribute support
 * `edit_geom` enable edit geometry support
 * `capture` enable capture support
+
+### Info 1 and Info 2
+
+Info1 and Info2 blocks are only supported currently on SQL Server and is a growing feature so documentation is not complete yet.
