@@ -3,7 +3,7 @@ List of new features and changes in IntraMaps Roam 2.2 (unreleased)
 # Major Features
 * Built on QGIS 2.4
 * Info2 and Info1 block support
-* Support for enable/disable of capture, edit, edit geom modes on layers
+* [[Support for enable/disable of capture, edit, edit geom modes on layers|Select-Config#setting-active-tools]]
 * [[Plugin model for extra side pages|Plugins]]
 * [[Better link support in info panel|Info-Links]]
 * Image file saving support
