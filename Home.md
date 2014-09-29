@@ -24,13 +24,10 @@ See [[Creating a IntraMap Roam project using the config manager|Creating-a-Roam-
 
 The recommended way to build a project is using the config manager however they can also be built by hand by following [[The Roam project spec|1.1-Creating-a-Roam-project]]
 
-### Plugins
-
-Roam 2.2 (master) will support a [[basic plugin model|Plugins]].
-
 ### Other useful titbits
 
 [[Links in Info Panels|Info-Links]]
+Roam 2.2 (master) will support a [[basic plugin model|Plugins]].
 
 ## Developer
 
