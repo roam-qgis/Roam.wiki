@@ -9,6 +9,9 @@ List of new features and changes in IntraMaps Roam 2.2 (unreleased)
 * Expaned state for Info panel  (double tap empty space between Edit button and Back button)
 * Support for enable/disable of capture, edit, edit geom modes on layers
 * Option widget (row of buttons rather than list) and stepper buttons for numbers
+* Plugin model for extra side pages
+* Better link support in info panel
+* Image file saving support
 
 # Minor Changes
 * Logs now in new logs\ folder
