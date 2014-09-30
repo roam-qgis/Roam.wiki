@@ -41,7 +41,7 @@ The image widget has been expanded to support a new drawpad input mode.  The dra
 ## Camera
 Camera integration has been added into image widget.  Images from the camera can also be annotated using the drawing pad.
 
-![logo](https://github.com/DMS-Aus/Roam/wiki/images/camera.png)
+![logo](http://i.imgur.com/C7c40Gl.png)
 
 ## GPS page
 Basic GPS information is now exposed on the GPS page on the sidebar. *DOP values are also shown in the status bar for aiding data collection.
