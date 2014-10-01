@@ -5,6 +5,10 @@ IntraMaps Roam is a simple data collection application built using QGIS. IntraMa
 
 See the [[FAQ|FAQ]] for the most common questions.
 
+## Lastest release
+
+The latest release is [2.2](https://github.com/DMS-Aus/Roam/releases/tag/v2.2)
+
 ## Getting started
 
 [[Installing|installing]] IntraMaps Roam is the first step to take, after that follow the guides below.
