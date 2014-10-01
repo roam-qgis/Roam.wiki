@@ -19,7 +19,7 @@ List of new features and changes in IntraMaps Roam 2.2
 
 Option row buttons can also have colour assigned for each button when selected
  
-![optionrow](https://github.com/DMS-Aus/Roam/wiki/images/optionrow3.png)
+![optionrow](https://github.com/DMS-Aus/Roam/wiki/images/optionrow3.PNG)
 
 * Stepper buttons for numbers
 
