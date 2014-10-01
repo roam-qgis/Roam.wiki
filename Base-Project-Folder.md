@@ -11,3 +11,5 @@ projectpaths:
 ```
 
 All paths, including the base `{install}\projects` folder will be searched when loading Roam.
+
+Config Manager will also load projects found in each one of the listed folders.
