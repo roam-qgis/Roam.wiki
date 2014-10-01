@@ -1,5 +1,7 @@
 List of new features and changes in IntraMaps Roam 2.1
 
+[Release Files](https://github.com/DMS-Aus/Roam/releases/tag/v2.1)
+
 # Major Features
 
 - Polygon and line capture support
