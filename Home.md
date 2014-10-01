@@ -11,8 +11,8 @@ See the [[FAQ|FAQ]] for the most common questions.
 
 ## What's New
 
-*  **[[2.1|Features-2.1]]**
-* **[[2.2|Features-2.2]]** (Unreleased)
+* **[[2.1|Features-2.1]]**
+* **[[2.2|Features-2.2]]**
 
 ## User
 
@@ -28,6 +28,7 @@ The recommended way to build a project is using the config manager however they 
 
 * [[Links in Info Panels|Info-Links]]
 * Roam 2.2 (master) will support a [[basic plugin model|Plugins]].
+* [[Add project search locations||Base-Project-Folder]]
 
 ## Developer
 
