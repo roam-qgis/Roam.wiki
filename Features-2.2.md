@@ -12,7 +12,8 @@ List of new features and changes in IntraMaps Roam 2.2
   * Images are now stored in the `_images` folder in the project folder. The file name is based on a date time stamp
 
 ## New Widgets
-* Option widget (row of buttons rather than list)
+
+### Option widget (row of buttons rather than list)
 
 ![optionrow](https://github.com/DMS-Aus/Roam/wiki/images/optionrow.png)
 ![optionrow](https://github.com/DMS-Aus/Roam/wiki/images/optionrow2.png)
@@ -21,15 +22,15 @@ Option row buttons can also have colour assigned for each button when selected
  
 ![optionrow](https://github.com/DMS-Aus/Roam/wiki/images/optionrow3.PNG)
 
-* Stepper buttons for numbers
+### Stepper buttons for numbers
 
 ![stepper](https://github.com/DMS-Aus/Roam/wiki/images/stepper.png)
 
-* Multi select lists
+### Multi select lists
 
 ![multilist](https://github.com/DMS-Aus/Roam/wiki/images/multilist.png)
 
-* Search in list widgets.
+### Search in list widgets.
 
 # Minor Changes
 * Logs now in new logs\ folder (Added by [[Heather|https://github.com/DMS-Aus/Roam/pull/141]])
