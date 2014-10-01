@@ -17,6 +17,6 @@ Installing a project on a device is just a matter of copying the folder from the
 
 ### Don't like the .exe installer?
 
-IntraMaps Roam can also be downloaded from [[IntraMaps Roam 2.1.zip|https://github.com/DMS-Aus/Roam/releases]] which includes everything the installer does just without the installer. You may use this to create your own install and setup process.
+IntraMaps Roam can also be downloaded from [[IntraMaps Roam.zip|https://github.com/DMS-Aus/Roam/releases]] which includes everything the installer does just without the installer. You may use this to create your own install and setup process.
 
 
