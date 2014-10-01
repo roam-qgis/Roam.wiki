@@ -1,7 +1,7 @@
 IntraMaps Roam is a simple data collection application built using QGIS. IntraMaps Roam is built as a standalone fully packaged Python application with everything included. QGIS is **not** required to be installed on the client machine and only on the machine that builds Roam from source.  Pre-built binary packages will be available after the first release. 
 
-![a](https://github.com/DMS-Aus/Roam/wiki/images/2.1-Release.png)
-![logo](https://github.com/DMS-Aus/Roam/wiki/images/capture2.1.png)
+![a](https://github.com/DMS-Aus/Roam/wiki/images/2.2-Release.png)
+![logo](https://github.com/DMS-Aus/Roam/wiki/images/capture2.2.png)
 
 See the [[FAQ|FAQ]] for the most common questions.
 
@@ -11,8 +11,8 @@ See the [[FAQ|FAQ]] for the most common questions.
 
 ## What's New
 
-* **[[2.1|Features-2.1]]**
 * **[[2.2|Features-2.2]]**
+* **[[2.1|Features-2.1]]**
 
 ## User
 
