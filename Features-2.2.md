@@ -1,4 +1,6 @@
-List of new features and changes in IntraMaps Roam 2.2 (unreleased)
+List of new features and changes in IntraMaps Roam 2.2
+
+[Release Files](https://github.com/DMS-Aus/Roam/releases/tag/v2.2)
 
 # Major Features
 * [[Built on QGIS 2.4|https://i.chzbgr.com/maxW500/465448704/hAA7ACF3A/]]
