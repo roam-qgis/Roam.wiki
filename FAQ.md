@@ -19,9 +19,9 @@ On the wish list. The goal would be to have QGIS complied against Qt5 and use th
 1. Building QGIS libs for android
 2. Creating a Python application for Android using the QGIS libs
 
-## Only point capture?
+## What geometry types are supported for capture
 
-Yes only in the first release but lines and polygons are planned, see ticket [[#62|https://github.com/DMS-Aus/Roam/issues/62]].  Happy to accept a pull request if you do implement this before us.
+All geometry types are supported. Points, Lines, and Polygons.
 
 ## Do I need to install QGIS or Python on the client?
 
