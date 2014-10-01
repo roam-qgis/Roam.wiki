@@ -29,3 +29,14 @@ selectlayerconfig:
 ### Info 1 and Info 2
 
 Info1 and Info2 blocks are only supported currently on SQL Server based layers and are a growing feature so documentation is not complete yet.
+
+
+```
+selectlayerconfig:
+  Inspection:
+    info1:
+      caption: Inspection
+      connection: from_layer
+      query: SELECT * FROM Inspection WHERE ID = :mapkey
+      type: sql
+```
