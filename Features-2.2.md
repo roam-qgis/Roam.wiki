@@ -10,6 +10,7 @@ List of new features and changes in IntraMaps Roam 2.2
 * [[Better link support in info panel|Info-Links]]
 * Image file saving support
   * Images are now stored in the `_images` folder in the project folder. The file name is based on a date time stamp
+* Search in list widgets.
 
 ## New Widgets
 
@@ -29,8 +30,6 @@ Option row buttons can also have colour assigned for each button when selected
 ### Multi select lists
 
 ![multilist](https://github.com/DMS-Aus/Roam/wiki/images/multilist.png)
-
-### Search in list widgets.
 
 # Minor Changes
 * Logs now in new logs\ folder (Added by [[Heather|https://github.com/DMS-Aus/Roam/pull/141]])
