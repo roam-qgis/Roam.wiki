@@ -12,7 +12,7 @@ The prefered way to store data on the admin machine for Roam projects is to stor
 
 A Roam project is simply a folder that is found in the `Projects` folder inside the Roam install folder.
 
-Installing a project on a device is just a matter of copying the folder from the admin machine to the client machine (data inclusive of source) using the method that works best for you.
+Installing a project on a device is just a matter of copying the folder from the admin machine to the client machine (data inclusive of course) using the method that works best for you.
 
 
 ### Don't like the .exe installer?
