@@ -35,6 +35,7 @@ Option row buttons can also have colour assigned for each button when selected
 * Logs now in new logs\ folder (Added by [[Heather|https://github.com/DMS-Aus/Roam/pull/141]])
 * Expand Info panel for more room.
 * `max_value('layer', 'field')` default function
+* Remember value button config in config manager
 * [Other fixes](https://github.com/DMS-Aus/Roam/issues?q=milestone%3A%222.2+-+Plugins+and+Customisation%22+is%3Aclosed)
 
 # API Changes
