@@ -1,4 +1,4 @@
-Installing Roam is as simple as running [[IntraMaps Roam 2.1.exe|https://github.com/DMS-Aus/Roam/releases]]. IntraMaps Roam installs into `C:\IntraMaps Roam` by default.  This installer can be used on the admin machine and also on each client.
+Installing Roam is as simple as running [[IntraMaps Roam.exe|https://github.com/DMS-Aus/Roam/releases]]. IntraMaps Roam installs into `C:\IntraMaps Roam` by default.  This installer can be used on the admin machine and also on each client.
 
 **Note:** QGIS is not needed on the client machine, only on the admin machine.
 
