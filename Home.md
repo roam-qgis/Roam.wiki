@@ -33,6 +33,7 @@ The recommended way to build a project is using the config manager however they 
 * [[Links in Info Panels|Info-Links]]
 * [[Adding extra function though plugins|Plugins]].
 * [[Add project search locations|Base-Project-Folder]]
+* [[Syncing|Syncing]]
 
 ## Developer
 
