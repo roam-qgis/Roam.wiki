@@ -5,42 +5,42 @@ Labels should have objectName = fieldname_label
 
 ## List/Multi List
 
-Designer Widget: QComboBox
-Object Name: fieldname
+* Designer Widget: QComboBox
+* Object Name: fieldname
 
 ## OptionRow
 
-Designer Widget: QWidget
-Object Name: fieldname
+* Designer Widget: QWidget
+* Object Name: fieldname
 
 ## Number/Number (Double)
 
-Designer Widget: QWidget
-Object Name: fieldname
+* Designer Widget: QWidget
+* Object Name: fieldname
 
 Right click widget and Promote To..
 
-Class: Stepper
-Header File: roam.editorwidgets.numberwidget
+* Class: Stepper
+* Header File: roam.editorwidgets.numberwidget
 
 ## Date
 
-Designer Widget: QWidget
-Object Name: fieldname
+* Designer Widget: QWidget
+* Object Name: fieldname
 
 Add a QDateTimeSpinBox and QPushButton inside the QWidget
 
 ## Text
 
-Designer Widget: QLineWidget
-Object Name: fieldname
+* Designer Widget: QLineWidget
+* Object Name: fieldname
 
 ## TextBlock
 
-Designer Widget: QPlainTextEdit
-Object Name: fieldname
+* Designer Widget: QPlainTextEdit
+* Object Name: fieldname
 
 ## Checkbox
 
-Designer Widget: QCheckBox
-Object Name: fieldname
+* Designer Widget: QCheckBox
+* Object Name: fieldname
