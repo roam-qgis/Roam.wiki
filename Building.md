@@ -28,7 +28,7 @@ Maybe I haven't tried but you are welcome.
 1. Download and install Visual Studio C++ Express
 2. Install QGIS using OSGeo4W
 3. Update you QGIS path See Setting QGIS path (default is C:\OSGeo4W
-2. Run ``setupdev.bat``
+2. Run ``scripts\setupdev.bat``
 
 ``setupdev.bat`` will download and install py2exe, easy_install, pip, and anything else the project needs.  
 
