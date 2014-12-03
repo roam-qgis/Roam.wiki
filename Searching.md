@@ -1,4 +1,4 @@
-Searching can be enabled for each project using the search plugin that is shipped with Roam.  Search is done as a plugin to allow it to be enable or disabled for each project.
+Searching can be enabled for each project using the search plugin that is shipped with Roam.  Search is done as a plugin to allow it to be enable or disabled for each project and as an example of a plugin implementation.
 
 ### Enable Search
 
