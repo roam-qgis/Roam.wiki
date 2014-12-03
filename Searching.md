@@ -36,3 +36,5 @@ Select the `Search` tab on the side bar and type your search query in box.  By d
 
 Without the column name
 ![search](https://github.com/DMS-Aus/Roam/wiki/images/search-nofield.png)
+
+Disable fuzzy search to match query exactly. 
