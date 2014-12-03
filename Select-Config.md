@@ -28,15 +28,26 @@ selectlayerconfig:
 
 ### Info 1 and Info 2
 
-Info1 and Info2 blocks are only supported currently on SQL Server based layers and are a growing feature so documentation is not complete yet.
+**Note:** Info1 and Info2 queries are only supported currently on SQL Server and SQLite based layers
 
+A info query can be defined for a layer in order to control the output of the info data.  You can also add related info about a feature using the info2 query.  Info2 queries will generate a new info block for each row in the return result.
+
+An example info1 and info2 query block is:
 
 ```
 selectlayerconfig:
-  Inspection:
+  Pipes:
     info1:
-      caption: Inspection
-      connection: from_layer
-      query: SELECT * FROM Inspection WHERE ID = :mapkey
+      query: SELECT pipe_no, photo, up_pit_no, type, dn_pit_no, length, dia_width, height, material, design_co,
+        condition, new_commen, date_inspe FROM Pipes WHERE ogr_fid = :mapkey
+      type: sql
+    info2:
+      caption: Pit Info
+      query: SELECT pit_no, type, date_inspe FROM Pits
+        WHERE pit_no = :up_pit_no OR pit_no = :dn_pit_no
       type: sql
 ```
+
+`:mapkey` will equal the feature id (`QgsFeature.id()`) for the selected feature you can use this to look up the related information in the database.
+
+As of `2.3.1` the attribute table of the selected feature is also passed in and can be used via the `:{fieldname}` convention e.g `:dn_pit_no` will be replaced with the value of that field when run.  This can allow for sub queries without using a join.
