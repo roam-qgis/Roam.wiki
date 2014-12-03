@@ -21,6 +21,7 @@ search:
   Pits:
     columns:
     - assetno
+    - type
 ```
 
 You may have as many columns that you need per column.
