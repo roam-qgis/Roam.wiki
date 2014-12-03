@@ -7,7 +7,7 @@ See the [[FAQ|FAQ]] for the most common questions.
 
 ## Lastest release
 
-The latest release is [2.2](https://github.com/DMS-Aus/Roam/releases/tag/v2.2)
+The latest release is [2.3.1](https://github.com/DMS-Aus/Roam/releases/tag/v2.3.1)
 
 ## Getting started
 
@@ -15,6 +15,7 @@ The latest release is [2.2](https://github.com/DMS-Aus/Roam/releases/tag/v2.2)
 
 ## What's New
 
+* **[[2.3.1|Features-2.3.1]]**
 * **[[2.2|Features-2.2]]**
 * **[[2.1|Features-2.1]]**
 
