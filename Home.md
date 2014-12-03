@@ -15,7 +15,7 @@ The latest release is [2.3.1](https://github.com/DMS-Aus/Roam/releases/tag/v2.3.
 
 ## What's New
 
-* **[[2.3.1|Features-2.3.1]]**
+* **[[2.3.1|Features-2.3]]**
 * **[[2.2|Features-2.2]]**
 * **[[2.1|Features-2.1]]**
 
