@@ -51,3 +51,14 @@ selectlayerconfig:
 `:mapkey` will equal the feature id (`QgsFeature.id()`) for the selected feature you can use this to look up the related information in the database.
 
 As of `2.3.1` the attribute table of the selected feature is also passed in and can be used via the `:{fieldname}` convention e.g `:dn_pit_no` will be replaced with the value of that field when run.  This can allow for sub queries without using a join.
+
+The connection to the database (sql server or sqlite) is taken from the `Pipes` layer in the QGIS project.  You can supply a `connection: {layername}` to take the value from another layer if needed e.g shapefile base file looking up pipe info in a different file.
+
+```
+selectlayerconfig:
+  Pipes:
+    info1:
+      connection: PipeInfo
+      query: SELECT pipe_no, photo, up_pit_no, type, dn_pit_no, length, dia_width, height, material, design_co,
+        condition, new_commen, date_inspe FROM Pipes WHERE ogr_fid = :mapkey
+```
