@@ -29,3 +29,10 @@ You may have as many columns that you need per column.
 The search index will be created on each project load and can be rebuilt in the UI if needed.
 
 ### Searching
+
+Select the `Search` tab on the side bar and type your search query in box.  By default Roam will use a fuzzy search meaning you can search for part of a column name or value to limit your results.
+
+![search](https://github.com/DMS-Aus/Roam/wiki/images/search.png)
+
+Without the column name
+![search](https://github.com/DMS-Aus/Roam/wiki/images/search-nofield.png)
