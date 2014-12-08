@@ -17,6 +17,7 @@ You can control the tools that are available for a given layer with the followin
 selectlayerconfig:
   pipes:
     tools:
+    - delete
     - edit_attributes
     - edit_geom
     - capture
