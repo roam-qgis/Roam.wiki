@@ -1,0 +1,1 @@
+# WIP: Notes on what is required to update a project to QGIS 3
